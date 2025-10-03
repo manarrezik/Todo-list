@@ -1,0 +1,145 @@
+
+body{
+  background-color: black;
+  color: white;
+  overflow: hidden;
+}
+h1{
+  text-align: center;
+}
+.todo-wrapper{
+  background-color: rgb(87, 77, 77);
+  width: 50%;
+  margin: auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgb(103, 91, 91);
+}.todo-input {
+  display: flex;
+  align-items: flex-end;   
+  justify-content: center;
+  gap: 20px;               
+  border-bottom: 1px solid rgb(77, 70, 70);
+  padding-bottom: 25px;
+  margin-bottom: 25px;
+}
+
+.to-do-input-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.to-do-input-item label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.to-do-input-item input {
+  border: none;
+  border-radius: 2px;
+  padding: 10px;
+  width: 200px; 
+}
+
+.to-do-input-item button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: rgb(100, 102, 208);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.to-do-input-item button:hover {
+  background-color: rgb(80, 82, 180);
+}
+
+.primary-button{
+  background-color:white;
+  color: black;
+  padding:10px 15px;
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+}
+.primary-button:hover{
+  background-color: rgb(100, 102, 208);
+  color: white;
+}
+.secondary-button{
+  background-color: rgb(64, 64, 95);
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+}
+.secondary-button:hover{
+  background-color:rgb(100, 102, 208);
+}
+.active{
+  background-color: rgb(100, 102, 208);
+}
+.todo-list{
+  display: flex;
+  flex-direction: column;
+}
+
+.btn-area{
+  margin-bottom: 15px;
+}
+.todo-list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;            
+  padding: 15px 25px;
+  margin-bottom: 10px;
+  box-shadow: 0 0 10px rgb(103, 91, 91);
+  color: rgb(64, 64, 95);
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.text-block {
+  display: flex;
+  flex-direction: column; 
+  align-items: flex-start;
+}
+
+.text-block h2 {
+  margin: 0;
+  color: rgb(100, 102, 208);
+}
+
+.text-block p {
+  margin: 5px 0 0 0;
+  font-size: 14px;
+  font-weight: normal;
+  color: white;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+}
+
+.icon-delete {
+  cursor: pointer;
+  font-size: 28px;
+  color: rgb(100, 102, 208);
+  margin-left: 10px;
+}
+.icon-delete:hover {
+  color: rgb(248, 241, 241);
+}
+
+.icon-done {
+  cursor: pointer;
+  font-size: 28px;
+  color: rgb(248, 241, 241);
+}
+.icon-done:hover {
+  color: rgb(100, 102, 208);
+}
